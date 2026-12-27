@@ -1,20 +1,11 @@
 
 # 👩🏽‍💻 Priscila Mestra
 
-**`AI GTM Engineer`**
+**`AI Creative Engineer`**
 
 I’ve always been driven by the curiosity to understand the behind-the-scenes of things. After navigating through various fronts in Marketing, I noticed a clear gap: the operational distance between creative processes and technology. To fill this gap, in 2020, I dove into Python, to merge my strategic background with the building of AI-First solutions. As a postgraduate specialist in Artificial Intelligence Applied to Growth Marketing, today I develop logical architectures, agents, and automations. 
 
-My core stack involves Python, n8n, APIs, RAG and agentic workflows.
-
-<img 
-    align="left" 
-    alt="GitHub" 
-    title="GitHub"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
-/>
+My core stack includes Python, JavaScript, n8n, APIs, RAG, and agentic workflows, with Docker, Supabase/PostgreSQL, and SQLite supporting the AI automation systems I build for marketing, content, and GTM operations.
 
 <img 
     align="left" 
@@ -141,3 +132,35 @@ My core stack involves Python, n8n, APIs, RAG and agentic workflows.
     style="padding-right: 10px;" 
     src="https://www.readmecodegen.com/api/social-icon?name=streamlit" 
 />
+
+
+<!-- JavaScript -->
+<img
+    align="left"
+    alt="JavaScript"
+    title="JavaScript"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+
+<!-- SQLite -->
+<img
+    align="left"
+    alt="SQLite"
+    title="SQLite"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+/>
+
+<!-- uv -->
+<img
+    align="left"
+    alt="uv"
+    title="uv"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.simpleicons.org/uv/DE5FE9"
+/>
+
