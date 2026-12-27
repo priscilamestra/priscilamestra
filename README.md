@@ -108,24 +108,6 @@ My core stack includes Python, JavaScript, n8n, APIs, RAG, and agentic workflows
 
 <img 
     align="left" 
-    alt="OpenAI" 
-    title="OpenAI"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://www.readmecodegen.com/api/social-icon?name=openai" 
-/>
-
-<img 
-    align="left" 
-    alt="Google" 
-    title="Google"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://www.readmecodegen.com/api/social-icon?name=google" 
-/>
-
-<img 
-    align="left" 
     alt="Streamlit" 
     title="Streamlit"
     width="30px" 
